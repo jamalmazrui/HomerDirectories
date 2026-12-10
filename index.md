@@ -46,7 +46,7 @@ This page is one part of [Homer Resources][p-resources], which lists every Homer
 
 ### Accessibility Skills for AI Agents {#d-a11yskills}
 
-175 accessibility skills from 8 public GitHub repositories, written for AI
+191 accessibility skills from 9 public GitHub repositories, written for AI
 coding agents to read and follow, each with its full text, its license, and a
 link to its source.
 [Open][d-a11yskills].
@@ -113,14 +113,14 @@ year, and each heading linking straight to the audio or video.
 
 ### Blind Vibe Coding {#d-vibecoding}
 
-63 resources for building apps nonvisually with AI, from tools and guides to
+64 resources for building apps nonvisually with AI, from tools and guides to
 podcasts, videos, and research, each with its cost, platforms, and the evidence
 behind it.
 [Open][d-vibecoding].
 
 ### DbDo Library {#d-dbdolibrary}
 
-28 free databases for DbDo, from talking books and accessibility guidelines to
+30 free databases for DbDo, from talking books and accessibility guidelines to
 radio stations and a job search, each heading a direct download, with DbDo's
 spoken tutorials.
 [Open][d-dbdolibrary].
