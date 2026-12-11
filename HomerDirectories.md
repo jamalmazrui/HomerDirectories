@@ -113,14 +113,14 @@ year, and each heading linking straight to the audio or video.
 
 ### Blind Vibe Coding {#d-vibecoding}
 
-64 resources for building apps nonvisually with AI, from tools and guides to
+65 resources for building apps nonvisually with AI, from tools and guides to
 podcasts, videos, and research, each with its cost, platforms, and the evidence
 behind it.
 [Open][d-vibecoding].
 
 ### DbDo Library {#d-dbdolibrary}
 
-30 free databases for DbDo, from talking books and accessibility guidelines to
+31 free databases for DbDo, from talking books and accessibility guidelines to
 radio stations and a job search, each heading a direct download, with DbDo's
 spoken tutorials.
 [Open][d-dbdolibrary].
