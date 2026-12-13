@@ -120,7 +120,7 @@ behind it.
 
 ### DbDo Library {#d-dbdolibrary}
 
-31 free databases for DbDo, from talking books and accessibility guidelines to
+39 free databases for DbDo, from talking books and accessibility guidelines to
 radio stations and a job search, each heading a direct download, with DbDo's
 spoken tutorials.
 [Open][d-dbdolibrary].
