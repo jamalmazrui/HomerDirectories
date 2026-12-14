@@ -1,6 +1,6 @@
 ---
 title: "Homer Directories"
-subtitle: "A Directory of 15 Free Reference Guides for Blind and Low Vision Readers"
+subtitle: "A Directory of 16 Free Reference Guides for Blind and Low Vision Readers"
 description: "Jamal Mazrui's free directories of resources for blind and low-vision people, each one web page under headings with appendixes for browsing a second way."
 author: "Jamal Mazrui"
 license: "CC BY-SA 4.0"
@@ -27,6 +27,7 @@ lang: en
     - [DbDo Library](#d-dbdolibrary)
     - [Described Tours](#d-describedtours)
     - [Homer Skills](#d-homerskills)
+    - [Open Knowledge](#d-openknowledge)
     - [Tech Training](#d-techtraining)
 
 ## Introduction {#introduction}
@@ -40,7 +41,7 @@ This page is one part of [Homer Resources][p-resources], which lists every Homer
 
 ## By the Numbers {#by-the-numbers}
 
-- 15 directories, each one web page you read in a browser.
+- 16 directories, each one web page you read in a browser.
 
 ## The Directories {#the-directories}
 
@@ -139,6 +140,13 @@ books, and databases the Homer way, each a zip to download for Claude,
 ChatGPT, and other agents.
 [Open][d-homerskills].
 
+### Open Knowledge {#d-openknowledge}
+
+30 collections of English books, recordings, encyclopedias, textbooks, lessons,
+research, and public records that anyone may download, reuse, and share, even
+commercially, asking at most for credit or share-alike.
+[Open][d-openknowledge].
+
 ### Tech Training {#d-techtraining}
 
 1,167 free video and audio presentations on technology and accessibility, from
@@ -156,6 +164,7 @@ ChatGPT, and other agents.
 [d-developers]: https://JamalMazrui.github.io/BlindDevelopers/
 [d-homerskills]: https://JamalMazrui.github.io/HomerSkills/
 [d-movers]: https://JamalMazrui.github.io/BlindMovers/
+[d-openknowledge]: https://JamalMazrui.github.io/OpenKnowledge/
 [d-presenters]: https://JamalMazrui.github.io/BlindPresenters/
 [d-skills]: https://JamalMazrui.github.io/BlindSkills/
 [d-techtraining]: https://JamalMazrui.github.io/TechTraining/
